@@ -1,0 +1,11 @@
+<h2>Wybierz lokalizację:</h2>
+
+<ul>
+  @for (loc of locations; track loc.id) {
+    <li style="margin-bottom: 8px;">
+      <a [routerLink]="['/details', loc.id]">
+        {{ loc.city }}, {{ loc.country }} ({{ loc.temperature }}°C)
+      </a>
+    </li>
+  }
+</ul>

@@ -1,0 +1,14 @@
+@if (weatherDetails) {
+  <div style="border: 1px solid #1976d2; padding: 15px; border-radius: 5px; max-width: 400px;">
+    <h2>Szczegóły lokalizacji</h2>
+    <p><strong>ID:</strong> {{ weatherDetails.id }}</p>
+    <p><strong>City:</strong> {{ weatherDetails.city }}</p>
+    <p><strong>Country:</strong> {{ weatherDetails.country }}</p>
+    <p><strong>Temperature:</strong> {{ weatherDetails.temperature }} °C</p>
+  </div>
+} @else {
+  <p style="color: red;">Nie znaleziono pomiarów dla ID: {{ locationId }}</p>
+}
+
+<br />
+<a routerLink="/">← Powrót do listy lokalizacji</a>
