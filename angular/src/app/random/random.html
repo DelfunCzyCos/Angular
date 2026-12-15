@@ -1,0 +1,18 @@
+<div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+  <p>Zakres losowania: od 1 do {{ max }}</p>
+  <button (click)="rng()">Losuj liczbę</button>
+
+  @if (liczba !== null) {
+    <p>Wylosowana liczba: <strong>{{ liczba }}</strong></p>
+
+    @if (liczba <= 0.5 * max) {
+      <p style="color: green;">
+        Liczba jest mniejsza lub równa {{ 0.5 * max }}
+      </p>
+    } @else {
+      <p style="color: red;">
+        Liczba jest większa od {{ 0.5 * max }}
+      </p>
+    }
+  }
+</div>
