@@ -1,11 +1,10 @@
-<h2>Wybierz lokalizację:</h2>
+<h2>Wybierz lokalizację, aby zobaczyć szczegóły pogody:</h2>
 
-<ul>
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 350px;">
   @for (loc of locations; track loc.id) {
-    <li style="margin-bottom: 8px;">
-      <a [routerLink]="['/details', loc.id]">
-        {{ loc.city }}, {{ loc.country }} ({{ loc.temperature }}°C)
-      </a>
-    </li>
+    <a mat-flat-button [routerLink]="['/details', loc.id]">
+      <mat-icon>thermostat</mat-icon>
+      {{ loc.city }} ({{ loc.country }}) — {{ loc.temperature }}°C
+    </a>
   }
-</ul>
+</div>

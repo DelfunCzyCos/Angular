@@ -1,10 +1,8 @@
-<header style="padding: 15px; background-color: #1976d2; color: white;">
-  <h1>Pogodynka</h1>
-  <nav>
-    <a routerLink="/" style="color: white; text-decoration: underline;">Lista lokalizacji</a>
-  </nav>
-</header>
+<mat-toolbar style="gap: 20px;">
+  <span>Pogodynka</span>
+  <a mat-flat-button routerLink="/">Lista lokalizacji</a>
+</mat-toolbar>
 
 <main style="padding: 20px;">
-   <router-outlet></router-outlet>
+  <router-outlet></router-outlet>
 </main>

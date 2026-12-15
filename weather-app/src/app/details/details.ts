@@ -1,10 +1,14 @@
 import { Component, OnInit, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
+import { MatCardModule } from '@angular/material/card';
+import { MatButtonModule } from '@angular/material/button';
+import { MatDividerModule } from '@angular/material/divider';
+import { MatIconModule } from '@angular/material/icon';
 import { Weather, WeatherData } from '../weather';
 
 @Component({
   selector: 'app-details',
-  imports: [RouterLink],
+  imports: [RouterLink, MatCardModule, MatButtonModule, MatDividerModule, MatIconModule],
   templateUrl: './details.html',
   styleUrl: './details.css',
 })
